@@ -44,9 +44,10 @@ app.use(
 ======================== */
 
 const DEFAULT_ALLOWED_ORIGINS = [
-  "http://localhost:5174",
+  "http://localhost:5173",
   "https://app.dailyfoodhut.com",
   "https://www.app.dailyfoodhut.com",
+
 ];
 
 const ALLOWED_ORIGINS = new Set(
