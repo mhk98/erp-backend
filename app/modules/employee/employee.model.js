@@ -27,12 +27,12 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       pre_joining_days: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 0,
       },
       payable_days: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 30,
       },
@@ -53,47 +53,47 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       basic_salary: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       incentive: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       festival_bonus: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 0,
       },
       // Amount added straight into net_salary, same as festival_bonus.
       bonus: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 0,
       },
       // "Additional Pay/ Allowance (If any)" — added into net_salary like bonus.
       additional_pay: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 0,
       },
       holiday_payment: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       total_salary: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       // Outstanding advance balance shown when the salary was entered.
       advance: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       // Part of the advance recovered from this salary — this (not `advance`)
       // is deducted from net_salary and posted as the LedgerHistory "Paid" row.
       advance_recovered: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 0,
       },
@@ -106,7 +106,7 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: false,
       },
       absent: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       half_day_absent: {
@@ -115,17 +115,17 @@ module.exports = (sequelize, DataTypes) => {
         defaultValue: 0,
       },
       friday_absent: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       unapproval_absent: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       // Days deducted from Basic Salary only (unlike the other absence
       // fields above, which deduct via the configurable per-day fine rates).
       approval_absent: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 0,
       },
@@ -137,7 +137,7 @@ module.exports = (sequelize, DataTypes) => {
       },
       // "Misc Deduction (If any)" — flat amount deducted from net_salary.
       misc_deduction: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 0,
       },
@@ -149,7 +149,7 @@ module.exports = (sequelize, DataTypes) => {
         defaultValue: 0,
       },
       net_salary: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       note: {

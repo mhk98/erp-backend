@@ -45,10 +45,10 @@ const blendAverage = ({ quantityBefore, averageBefore, inQuantity, inCost }) => 
 const averageFields = (stockType, { average, quantityAfter }) => {
   const avg = round4(average);
   if (stockType === "ProductStock") {
-    return { averageCost: avg, purchase_price: Math.round(avg) };
+    return { averageCost: avg, purchase_price: round2(avg) };
   }
   if (isProductPool(stockType)) {
-    return { averageCost: avg, purchase_price: Math.round(avg * Math.max(quantityAfter, 0)) };
+    return { averageCost: avg, purchase_price: round2(avg * Math.max(quantityAfter, 0)) };
   }
   return { cost: round2(avg * Math.max(quantityAfter, 0)) };
 };

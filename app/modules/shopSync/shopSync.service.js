@@ -287,8 +287,8 @@ const resolveStockLines = async (items = []) => {
             },
           ]
         : [],
-      saleTotal: Math.round(line.saleTotal),
-      purchaseTotal: Math.round(line.unitCost * line.quantity),
+      saleTotal: Math.round(line.saleTotal * 100) / 100,
+      purchaseTotal: Math.round(line.unitCost * line.quantity * 100) / 100,
     });
   }
 

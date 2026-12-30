@@ -21,7 +21,7 @@ module.exports = (sequelize, DataTypes) => {
       },
 
       weight: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       unit: {

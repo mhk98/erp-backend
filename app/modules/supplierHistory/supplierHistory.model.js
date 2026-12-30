@@ -16,7 +16,7 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       amount: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       // Links this ledger row back to the Item Purchase (Manufacture) record

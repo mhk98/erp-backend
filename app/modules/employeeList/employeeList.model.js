@@ -70,7 +70,7 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       salary: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         validate: {
           notEmpty: true, // Ensure name is not empty

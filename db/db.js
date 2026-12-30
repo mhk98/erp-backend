@@ -20,6 +20,9 @@ const sequelize = new Sequelize(
     // },
     dialectOptions: {
       connectTimeout: 30000,
+      // DECIMAL columns come back as JS numbers (1.4), not strings ("1.40"),
+      // so `a + b` on quantities/amounts adds instead of concatenating.
+      decimalNumbers: true,
     },
     retry: {
       max: 1, // retry একবারই — বারবার retry = connection limit শেষ হয়

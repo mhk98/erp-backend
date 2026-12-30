@@ -20,7 +20,7 @@ module.exports = (sequelize, DataTypes) => {
       },
 
       amount: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         defaultValue: 0,
         allowNull: true,
       },
@@ -37,27 +37,27 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       subTotal: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       discount: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       deliveryCharge: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       total: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       paidAmount: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       dueAmount: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       address: {

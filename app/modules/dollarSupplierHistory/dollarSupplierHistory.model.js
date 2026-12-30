@@ -25,7 +25,7 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       amount: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       // Dollar-supplier purchases are entered in USD; amount above holds the

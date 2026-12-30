@@ -19,14 +19,14 @@ module.exports = (sequelize, DataTypes) => {
         },
       },
       price: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         validate: {
           notEmpty: true, // Ensure name is not empty
         },
       },
       quantity: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         defaultValue: 0,
         allowNull: true,
       },

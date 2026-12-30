@@ -2061,7 +2061,7 @@ const ensureItemRequisitionQuantityColumns = async () => {
   for (const columnName of ["reduceQuantity", "netQuantity"]) {
     if (!tableDefinition[columnName]) {
       await queryInterface.addColumn(tableName, columnName, {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         defaultValue: 0,
         allowNull: true,
       });
@@ -2253,12 +2253,12 @@ const ensureEmployeeColumns = async () => {
     defaultValue: 0,
   });
   await maybeAddColumn("pre_joining_days", {
-    type: DataTypes.INTEGER(10),
+    type: DataTypes.DECIMAL(15, 2),
     allowNull: false,
     defaultValue: 0,
   });
   await maybeAddColumn("payable_days", {
-    type: DataTypes.INTEGER(10),
+    type: DataTypes.DECIMAL(15, 2),
     allowNull: false,
     defaultValue: 30,
   });
@@ -2271,7 +2271,7 @@ const ensureEmployeeColumns = async () => {
     allowNull: true,
   });
   await maybeAddColumn("festival_bonus", {
-    type: DataTypes.INTEGER(10),
+    type: DataTypes.DECIMAL(15, 2),
     allowNull: false,
     defaultValue: 0,
   });
@@ -2281,17 +2281,17 @@ const ensureEmployeeColumns = async () => {
     defaultValue: 0,
   });
   await maybeAddColumn("bonus", {
-    type: DataTypes.INTEGER(10),
+    type: DataTypes.DECIMAL(15, 2),
     allowNull: false,
     defaultValue: 0,
   });
   await maybeAddColumn("approval_absent", {
-    type: DataTypes.INTEGER(10),
+    type: DataTypes.DECIMAL(15, 2),
     allowNull: false,
     defaultValue: 0,
   });
   await maybeAddColumn("additional_pay", {
-    type: DataTypes.INTEGER(10),
+    type: DataTypes.DECIMAL(15, 2),
     allowNull: false,
     defaultValue: 0,
   });
@@ -2301,13 +2301,13 @@ const ensureEmployeeColumns = async () => {
     defaultValue: 0,
   });
   await maybeAddColumn("misc_deduction", {
-    type: DataTypes.INTEGER(10),
+    type: DataTypes.DECIMAL(15, 2),
     allowNull: false,
     defaultValue: 0,
   });
   if (!tableDefinition.advance_recovered) {
     await maybeAddColumn("advance_recovered", {
-      type: DataTypes.INTEGER(10),
+      type: DataTypes.DECIMAL(15, 2),
       allowNull: false,
       defaultValue: 0,
     });
@@ -3219,7 +3219,7 @@ const ensureAssetsStockColumns = async () => {
 
   if (!tableDefinition.price) {
     await queryInterface.addColumn(tableName, "price", {
-      type: DataTypes.INTEGER(10),
+      type: DataTypes.DECIMAL(15, 2),
       allowNull: false,
       defaultValue: 0,
     });
@@ -3233,7 +3233,7 @@ const ensureInventoryMinimumStockColumn = async () => {
 
   if (!tableDefinition.minimumStock) {
     await queryInterface.addColumn(tableName, "minimumStock", {
-      type: DataTypes.INTEGER,
+      type: DataTypes.DECIMAL(15, 2),
       allowNull: true,
       defaultValue: 0,
     });
@@ -4212,7 +4212,7 @@ const ensureDamageStockPriceColumns = async (modelKey) => {
 
   if (!tableDefinition.purchase_price) {
     await queryInterface.addColumn(tableName, "purchase_price", {
-      type: DataTypes.INTEGER(10),
+      type: DataTypes.DECIMAL(15, 2),
       allowNull: true,
       defaultValue: 0,
     });
@@ -4220,7 +4220,7 @@ const ensureDamageStockPriceColumns = async (modelKey) => {
 
   if (!tableDefinition.sale_price) {
     await queryInterface.addColumn(tableName, "sale_price", {
-      type: DataTypes.INTEGER(10),
+      type: DataTypes.DECIMAL(15, 2),
       allowNull: true,
       defaultValue: 0,
     });

@@ -292,7 +292,7 @@ const rebuildAssetsStockBalances = async (transaction) => {
           price: (() => {
             const cost = purchaseCosts.get(stock.Id);
             if (cost?.quantity) {
-              return Math.round(n(cost.amount) / n(cost.quantity));
+              return Math.round((n(cost.amount) / n(cost.quantity)) * 100) / 100;
             }
 
             return latestPrices.has(stock.Id)

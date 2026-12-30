@@ -281,14 +281,14 @@ const updateOneFromDB = async (id, payload) => {
 
 // Restricted price edit for the Stock Product screen. Only the two unit-price
 // fields are ever touched here (route is admin/superAdmin only), and both are
-// stored as non-negative integers to match the column type.
+// stored as non-negative numbers (2 decimals) to match the DECIMAL(15,2) column.
 const parsePriceInput = (value, label) => {
   if (value === undefined || value === null || value === "") return undefined;
   const number = Number(value);
   if (!Number.isFinite(number) || number < 0) {
     throw new ApiError(400, `${label} must be a non-negative number`);
   }
-  return Math.round(number);
+  return Math.round(number * 100) / 100;
 };
 
 const updatePriceFromDB = async (id, payload = {}) => {

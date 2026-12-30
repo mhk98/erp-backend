@@ -15,7 +15,7 @@ module.exports = (sequelize, DataTypes) => {
       bookId: { type: DataTypes.INTEGER(10), allowNull: true },
       cashInOutId: { type: DataTypes.INTEGER(10), allowNull: true },
       date: { type: DataTypes.DATEONLY, allowNull: true },
-      amount: { type: DataTypes.INTEGER(10), allowNull: true },
+      amount: { type: DataTypes.DECIMAL(15, 2), allowNull: true },
       paymentMode: { type: DataTypes.STRING, allowNull: true },
       // "CashIn" = loan taken, "CashOut" = repayment — same convention as
       // CashInOut.paymentStatus, mirrored verbatim from the source entry.

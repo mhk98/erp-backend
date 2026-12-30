@@ -25,19 +25,19 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       products: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       purchase: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       revenue: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       return: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       marketingSpends: {
@@ -71,11 +71,11 @@ module.exports = (sequelize, DataTypes) => {
         defaultValue: 0,
       },
       cost: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       profitLoss: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
       note: {

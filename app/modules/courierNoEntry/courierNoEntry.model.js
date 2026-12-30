@@ -32,17 +32,17 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       purchase_price: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 0,
       },
       sale_price: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         defaultValue: 0,
       },
       quantity: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         defaultValue: 0,
         allowNull: true,
       },

@@ -53,12 +53,12 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       quantity: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         defaultValue: 0,
         allowNull: true,
       },
       amount: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         defaultValue: 0,
         allowNull: true,
       },

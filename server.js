@@ -27,7 +27,7 @@ const app = express();
 const server = http.createServer(app);
 initializeChatSocket(server);
 
-const PORT = process.env.PORT || 4000;
+const PORT = process.env.PORT || 5000;
 
 /* ========================
    SECURITY HEADERS

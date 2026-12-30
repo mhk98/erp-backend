@@ -19,7 +19,7 @@ test('empty stock takes the incoming cost; fractional averages are kept exactly'
   assert.equal(blendAverage({ quantityBefore: -2, averageBefore: 99, inQuantity: 3, inCost: 12 }), 12);
   const r = inbound('ProductStock', { quantity: 2, averageCost: 10 }, { quantity: 1, unitCost: 11 });
   assert.equal(r.average, 10.3333);
-  assert.equal(r.fields.purchase_price, 10);
+  assert.equal(r.fields.purchase_price, 10.33);
 });
 
 test('damage stock keeps a total value; item stock keeps cost = qty × average', () => {
@@ -36,5 +36,5 @@ test('damage stock keeps a total value; item stock keeps cost = qty × average',
 test('a legacy row without averageCost falls back to its purchase price', () => {
   assert.equal(currentAverage('ProductStock', { quantity: 5, purchase_price: 184 }), 184);
   assert.deepEqual(revalue('ProductStock', { quantity: 5, averageCost: 184 }, { average: 190.5 }).fields,
-    { averageCost: 190.5, purchase_price: 191 });
+    { averageCost: 190.5, purchase_price: 190.5 });
 });

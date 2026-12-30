@@ -1,0 +1,1112 @@
+[
+  {
+    "TABLE_NAME": "Variations",
+    "COLUMN_NAME": "weight",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ReceivedProducts",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ReceivedProducts",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ReceivedProducts",
+    "COLUMN_NAME": "weight",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ReceivedProducts",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMasters",
+    "COLUMN_NAME": "weight",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMasters",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMasters",
+    "COLUMN_NAME": "minimumStock",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMasters",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "InventoryMasters",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "IntransitProducts",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "IntransitProducts",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "IntransitProducts",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "CourierNoEntries",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "CourierNoEntries",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "CourierNoEntries",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ReturnProducts",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ReturnProducts",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ReturnProducts",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PurchaseReturnProducts",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PurchaseReturnProducts",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PurchaseReturnProducts",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ConfirmOrders",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ConfirmOrders",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "WarrantyProducts",
+    "COLUMN_NAME": "price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "WarrantyProducts",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageProducts",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageProducts",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageProducts",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageStocks",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageStocks",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageStocks",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageReparingStocks",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageReparingStocks",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageReparingStocks",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageRepairs",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageRepairs",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageRepairs",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageRepaireds",
+    "COLUMN_NAME": "purchase_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageRepaireds",
+    "COLUMN_NAME": "sale_price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DamageRepaireds",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsPurchases",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsPurchases",
+    "COLUMN_NAME": "price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsPurchases",
+    "COLUMN_NAME": "total",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsStocks",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsStocks",
+    "COLUMN_NAME": "price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsSales",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsSales",
+    "COLUMN_NAME": "price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsSales",
+    "COLUMN_NAME": "total",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsDamages",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsDamages",
+    "COLUMN_NAME": "price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsDamages",
+    "COLUMN_NAME": "total",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ProfitLosses",
+    "COLUMN_NAME": "products",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ProfitLosses",
+    "COLUMN_NAME": "purchase",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ProfitLosses",
+    "COLUMN_NAME": "revenue",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ProfitLosses",
+    "COLUMN_NAME": "return",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ProfitLosses",
+    "COLUMN_NAME": "cost",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ProfitLosses",
+    "COLUMN_NAME": "profitLoss",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AutoProfitLosses",
+    "COLUMN_NAME": "products",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AutoProfitLosses",
+    "COLUMN_NAME": "purchase",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AutoProfitLosses",
+    "COLUMN_NAME": "revenue",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AutoProfitLosses",
+    "COLUMN_NAME": "return",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AutoProfitLosses",
+    "COLUMN_NAME": "cost",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AutoProfitLosses",
+    "COLUMN_NAME": "profitLoss",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "UserProfitLosses",
+    "COLUMN_NAME": "products",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "UserProfitLosses",
+    "COLUMN_NAME": "purchase",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "UserProfitLosses",
+    "COLUMN_NAME": "revenue",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "UserProfitLosses",
+    "COLUMN_NAME": "return",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "UserProfitLosses",
+    "COLUMN_NAME": "cost",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "UserProfitLosses",
+    "COLUMN_NAME": "profitLoss",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "LenderHistories",
+    "COLUMN_NAME": "amount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "SupplierHistories",
+    "COLUMN_NAME": "amount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "DollarSupplierHistories",
+    "COLUMN_NAME": "amount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "pre_joining_days",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "payable_days",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "30",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "basic_salary",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "incentive",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "festival_bonus",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "bonus",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "additional_pay",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "holiday_payment",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "total_salary",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "advance",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "advance_recovered",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "absent",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "friday_absent",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "unapproval_absent",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "approval_absent",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "misc_deduction",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Employees",
+    "COLUMN_NAME": "net_salary",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "EmployeeLists",
+    "COLUMN_NAME": "salary",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "LogisticUpdates",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Salaries",
+    "COLUMN_NAME": "absent",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Salaries",
+    "COLUMN_NAME": "friday_absent",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "Salaries",
+    "COLUMN_NAME": "unapproval_absent",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PurchaseRequisitions",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PurchaseRequisitions",
+    "COLUMN_NAME": "amount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ItemRequisitions",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ItemRequisitions",
+    "COLUMN_NAME": "reduceQuantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ItemRequisitions",
+    "COLUMN_NAME": "netQuantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "ItemRequisitions",
+    "COLUMN_NAME": "amount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsRequisitions",
+    "COLUMN_NAME": "quantity",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsRequisitions",
+    "COLUMN_NAME": "price",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "AssetsRequisitions",
+    "COLUMN_NAME": "total",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "NO",
+    "COLUMN_DEFAULT": null,
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PosReports",
+    "COLUMN_NAME": "amount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(10)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "0",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PosReports",
+    "COLUMN_NAME": "subTotal",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PosReports",
+    "COLUMN_NAME": "discount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PosReports",
+    "COLUMN_NAME": "deliveryCharge",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PosReports",
+    "COLUMN_NAME": "total",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PosReports",
+    "COLUMN_NAME": "paidAmount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  },
+  {
+    "TABLE_NAME": "PosReports",
+    "COLUMN_NAME": "dueAmount",
+    "DATA_TYPE": "int",
+    "COLUMN_TYPE": "int(11)",
+    "NUMERIC_SCALE": 0,
+    "IS_NULLABLE": "YES",
+    "COLUMN_DEFAULT": "NULL",
+    "COLUMN_COMMENT": ""
+  }
+]

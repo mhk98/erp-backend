@@ -301,7 +301,7 @@ const unwindPayrollAdvanceRecovery = async (
     );
     if (nextAdvance !== round2(payroll.advance)) {
       await payroll.update(
-        { advance: Math.round(nextAdvance) },
+        { advance: round2(nextAdvance) },
         { transaction },
       );
     }
@@ -337,12 +337,12 @@ const unwindPayrollAdvanceRecovery = async (
 
     await payroll.update(
       {
-        // INTEGER columns on the payroll table
-        advance_recovered: Math.round(nextRecovered),
-        advance: Math.round(
+        // DECIMAL(15,2) columns on the payroll table
+        advance_recovered: round2(nextRecovered),
+        advance: round2(
           Math.max(round2(payroll.advance) - cut, nextRecovered),
         ),
-        net_salary: Math.round(Number(payroll.net_salary || 0) + cut),
+        net_salary: round2(Number(payroll.net_salary || 0) + cut),
       },
       { transaction },
     );

@@ -20,15 +20,15 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       absent: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       friday_absent: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       unapproval_absent: {
-        type: DataTypes.INTEGER,
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: true,
       },
       note: {

@@ -26,26 +26,26 @@ module.exports = (sequelize, DataTypes) => {
         allowNull: true,
       },
       products: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
       },
 
       purchase: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         validate: {
           notEmpty: true, // Ensure price is not empty
         },
       },
       revenue: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         validate: {
           notEmpty: true, // Ensure price is not empty
         },
       },
       return: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         validate: {
           notEmpty: true, // Ensure price is not empty
@@ -90,7 +90,7 @@ module.exports = (sequelize, DataTypes) => {
       },
 
       cost: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         validate: {
           notEmpty: true, // Ensure price is not empty
@@ -98,7 +98,7 @@ module.exports = (sequelize, DataTypes) => {
       },
 
       profitLoss: {
-        type: DataTypes.INTEGER(10),
+        type: DataTypes.DECIMAL(15, 2),
         allowNull: false,
         validate: {
           notEmpty: true, // Ensure price is not empty
